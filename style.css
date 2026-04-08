@@ -1,0 +1,106 @@
+body {
+    border-top: 30px solid rgba(220, 176, 89, 0.949);
+    border-right: 70px solid rgba(220, 176, 89, 0.949);
+    border-bottom:30px solid rgba(220, 176, 89, 0.949) ;
+    border-left:70px solid rgba(220, 176, 89, 0.949) ;
+    border-radius: 10px;
+}
+
+
+h1 {
+    font-size: 80px;
+    margin-bottom: -10px;
+    margin-top: -3px;
+    color: rgb(35, 23, 6);
+    font-weight: 900em;
+    margin-left: 0px;
+}
+
+#container {
+    width: 950px;
+    margin-left:auto;
+    margin-right: auto;
+}
+
+#menu {
+    width: 170px;
+    float: left;
+}
+
+#menu ul {
+    margin: 0px;
+    list-style-type: none;
+}
+
+#main {
+    margin-left: 190px;
+}
+
+#footer {
+    margin-top: 20px;
+    clear: both;
+    text-align: center;
+    margin: 0px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    background-color: rgb(35, 23, 6);
+    color: white;
+    margin-bottom: 0px;
+}
+ 
+button {
+    background-color: rgb(240, 192, 107);
+}
+
+button:hover {
+    background-color: rgb(187, 174, 156);
+}
+
+.emma {
+    margin-bottom: 3px;
+}
+
+.dara {
+    margin-bottom: 3px;
+}
+
+.fola {
+    margin-bottom: 3px;
+}
+
+.caleb {
+    margin-bottom: 3px;
+}
+
+.dan {
+    margin-bottom: 3px;
+}
+
+#image {
+    float: right;
+}
+
+a {
+    color: green;
+    text-decoration: none;
+}
+
+.emi {
+    color:rgb(240, 192, 107) ;
+    text-decoration: underline;
+}
+
+.ewo {
+    color: red;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: rgb(85, 66, 66);
+}
+
+
+
+#header {
+    margin-left: 5px;
+}
